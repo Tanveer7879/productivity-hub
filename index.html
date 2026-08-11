@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Productivity Hub</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header class="topbar">
+
+    <div>
+        <h1>🚀 Productivity Hub</h1>
+        <p>Turn your study goals into a game.</p>
+    </div>
+
+    <div class="topbar-right">
+
+        <!-- Profile -->
+        <div class="profile-display">
+
+            <div class="profile-avatar" id="profile-avatar">
+                👤
+            </div>
+
+            <div class="profile-info">
+                <strong id="profile-name">Student</strong>
+                <button id="edit-profile-btn">✏️ Edit</button>
+            </div>
+
+        </div>
+
+        <!-- Coins -->
+        <div class="coin-display">
+            <span class="coin-icon"></span>
+            <span id="coins">0</span>
+        </div>
+
+    </div>
+
+</header>
+
+
+    <main class="dashboard">
+
+        <!-- Rank Card -->
+        <section class="card rank-card">
+            <h2>🏆 Your Rank</h2>
+
+            <div class="rank-name" id="rank">
+                Beginner
+            </div>
+            <div id="premium-status" class="premium-status hidden">
+    👑 Premium Student
+</div>
+
+            <p>
+                <span id="coin-progress">0</span> / 1,000 coins
+            </p>
+
+            <div class="progress-bar">
+                <div class="progress-fill" id="rank-progress"></div>
+            </div>
+        </section>
+
+
+        <!-- Streak Card -->
+        <section class="card">
+            <h2>🔥 Study Streak</h2>
+
+            <div class="big-number" id="streak">
+                0
+            </div>
+
+            <p>Days in a row</p>
+        </section>
+
+
+        <!-- Focus Timer Card -->
+<section class="card timer-card">
+    <h2>⏱️ Focus Session</h2>
+
+    <div class="timer" id="timer">
+        40:00
+    </div>
+
+    <div class="timer-buttons">
+        <button id="start-btn">
+            ▶️ Start Studying
+        </button>
+
+        <button id="pause-btn" disabled>
+            ⏸️ Pause
+        </button>
+
+        <button id="reset-btn">
+            🔄 Reset
+        </button>
+    </div>
+</section>
+
+<!-- Break Timer Card -->
+
+<section class="card break-timer-card">
+
+    <h2>☕ Break Timer</h2>
+
+    <div id="break-timer-display" class="break-timer-display">
+        30:00
+    </div>
+
+    <button id="start-break-btn">
+        ☕ Start Break
+    </button>
+
+</section>
+        <!-- Today's Quests -->
+        <section class="card quests-card">
+            <h2>🎯 Today's Quests</h2>
+
+            <div class="quest">
+                <span>📚 Study for 40 minutes</span>
+                <strong>+10 🪙</strong>
+            </div>
+
+            <div class="quest">
+                <span>📝 Complete one task</span>
+                <strong>+20 🪙</strong>
+            </div>
+
+            <div class="quest">
+                <span>🔥 Maintain your streak</span>
+                <strong>+30 🪙</strong>
+            </div>
+        </section>
+
+
+<!-- Achievements -->
+<section class="card">
+    <h2>🏅 Achievements</h2>
+
+<div class="achievement locked" id="first-step">
+    🔒 <strong>First Step</strong>
+    <span>Complete your first study session.</span>
+</div>
+
+    <div class="achievement locked" id="seven-day-warrior">
+        🔒 <strong>7 Day Warrior</strong>
+        <span>Maintain a 7-day streak.</span>
+    </div>
+    <div class="achievement special-badge locked" id="special-badge">
+    🔒 <strong>Special Badge</strong>
+    <span>Purchase the Special Badge from the Rewards Shop.</span>
+</div>
+</section>
+<!-- Rewards Shop -->
+<section class="card rewards-card">
+    <h2>🎁 Rewards Shop</h2>
+
+    <div class="rewards-grid">
+
+        <div class="reward">
+            <div class="reward-icon">☕</div>
+            <h3>30 Min Break Pass</h3>
+            <p>Take a guilt-free 30 minute break.</p>
+
+            <div class="reward-cost">
+                100
+                <span class="coin-icon"></span>
+            </div>
+
+            <button class="buy-reward" data-reward="break-pass" data-cost="100">
+    Buy Reward
+</button>
+<div id="break-pass-status" class="break-pass-status hidden">
+    ☕ Break Pass Unlocked
+</div>
+        </div>
+
+
+        <div class="reward">
+            <div class="reward-icon">🎨</div>
+            <h3>Custom Theme</h3>
+            <p>Unlock a special Productivity Hub theme.</p>
+
+            <div class="reward-cost">
+                250
+                <span class="coin-icon"></span>
+            </div>
+
+            <button class="buy-reward" data-reward="custom-theme" data-cost="250">
+    Buy Reward
+</button>
+        </div>
+
+
+        <div class="reward">
+            <div class="reward-icon">🏆</div>
+            <h3>Special Badge</h3>
+            <p>Show off your achievement with a special badge.</p>
+
+            <div class="reward-cost">
+                500
+                <span class="coin-icon"></span>
+            </div>
+
+            <button class="buy-reward" data-reward="special-badge" data-cost="500">
+    Buy Reward
+</button>
+        </div>
+
+
+        <div class="reward premium-reward">
+            <div class="reward-icon">👑</div>
+            <h3>Premium Reward</h3>
+            <p>Unlock the exclusive Premium Student status.</p>
+
+            <div class="reward-cost">
+                1,000
+                <span class="coin-icon"></span>
+            </div>
+
+            <button class="buy-reward" data-reward="premium" data-cost="1000">
+    Buy Reward
+</button>
+        </div>
+
+    </div>
+</section>
+    </main>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>

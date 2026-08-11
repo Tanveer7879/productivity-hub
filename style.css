@@ -1,0 +1,574 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #0f1117;
+    color: white;
+    min-height: 100vh;
+    padding: 30px;
+}
+
+/* TOP BAR */
+
+.topbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.topbar h1 {
+    font-size: 42px;
+    margin-bottom: 8px;
+}
+
+.topbar p {
+    color: #9ca3af;
+    font-size: 18px;
+}
+
+.coin-display {
+    background: #191d27;
+    border: 1px solid #2d3340;
+    padding: 15px 22px;
+    border-radius: 14px;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+
+/* DASHBOARD */
+
+.dashboard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+
+/* CARDS */
+
+.card {
+    background: #171a22;
+    border: 1px solid #292e39;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25);
+}
+
+.card h2 {
+    font-size: 22px;
+    margin-bottom: 18px;
+}
+
+
+/* RANK */
+
+.rank-card {
+    grid-column: span 2;
+}
+
+.rank-name {
+    font-size: 34px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.rank-card p {
+    color: #aeb4c0;
+    margin-bottom: 12px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 12px;
+    background: #292e39;
+    border-radius: 20px;
+    overflow: hidden;
+}
+
+.progress-fill {
+    width: 0%;
+    height: 100%;
+    background: #f5b942;
+    border-radius: 20px;
+    transition: width 0.4s ease;
+}
+
+
+/* STREAK */
+
+.big-number {
+    font-size: 50px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.card p {
+    color: #9ca3af;
+}
+
+
+/* TIMER */
+
+.timer {
+    font-size: 55px;
+    font-weight: bold;
+    text-align: center;
+    margin: 20px 0;
+}
+
+button {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 10px;
+    background: #f5b942;
+    color: #111;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+button:hover {
+    transform: translateY(-2px);
+}
+
+
+/* QUESTS */
+
+.quest {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 14px;
+    margin-bottom: 10px;
+    background: #1e222c;
+    border-radius: 10px;
+}
+
+.quest strong {
+    color: #f5b942;
+}
+
+
+/* ACHIEVEMENTS */
+
+.achievement {
+    padding: 14px;
+    margin-bottom: 10px;
+    background: #1e222c;
+    border-radius: 10px;
+}
+
+.achievement span {
+    display: block;
+    color: #9ca3af;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+.locked {
+    opacity: 0.5;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    body {
+        padding: 20px;
+    }
+
+    .topbar {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 20px;
+    }
+
+    .topbar h1 {
+        font-size: 32px;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .rank-card {
+        grid-column: span 1;
+    }
+}
+/* ================================
+   GOLD COIN ICON
+================================ */
+
+.coin-icon {
+    width: 24px;
+    height: 24px;
+    display: inline-block;
+    border-radius: 50%;
+    background: linear-gradient(
+        145deg,
+        #fff3a3,
+        #ffd700 35%,
+        #e6a900 70%,
+        #b87900
+    );
+    border: 2px solid #b87900;
+    box-shadow:
+        inset 2px 2px 3px rgba(255, 255, 255, 0.7),
+        inset -2px -2px 3px rgba(120, 70, 0, 0.35),
+        0 2px 5px rgba(0, 0, 0, 0.25);
+
+    position: relative;
+    vertical-align: middle;
+}
+
+.coin-icon::after {
+    content: "★";
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 11px;
+    color: #9a6500;
+    text-shadow: 0 1px rgba(255, 255, 255, 0.5);
+}
+/* ================================
+REWARDS SHOP
+================================ */
+
+.rewards-card {
+    grid-column: span 2;
+}
+
+.rewards-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.reward {
+    background: #1e222c;
+    border: 1px solid #292e39;
+    border-radius: 14px;
+    padding: 20px;
+    text-align: center;
+}
+
+.reward-icon {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+.reward h3 {
+    font-size: 19px;
+    margin-bottom: 8px;
+}
+
+.reward p {
+    color: #9ca3af;
+    font-size: 14px;
+    margin-bottom: 15px;
+}
+
+.reward-cost {
+    font-size: 21px;
+    font-weight: bold;
+    color: #f5b942;
+    margin-bottom: 15px;
+}
+
+.reward button {
+    width: 100%;
+}
+
+.premium-reward {
+    border: 1px solid #f5b942;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    .rewards-card {
+        grid-column: span 1;
+    }
+
+    .rewards-grid {
+        grid-template-columns: 1fr;
+    }
+
+}
+.buy-reward:disabled {
+    background: #292e39;
+    color: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+}
+/* ================================
+PREMIUM STUDENT
+================================ */
+
+.premium-status {
+    display: inline-block;
+    margin-bottom: 15px;
+    padding: 8px 14px;
+    border-radius: 20px;
+    background: #292e39;
+    border: 1px solid #f5b942;
+    color: #f5b942;
+    font-weight: bold;
+    font-size: 15px;
+}
+
+.hidden {
+    display: none;
+}
+/* ================================
+CUSTOM THEME
+================================ */
+
+body.custom-theme {
+    background: #120d1f;
+}
+
+body.custom-theme .card {
+    background: #1d1529;
+    border-color: #6d4aff;
+}
+
+body.custom-theme .quest,
+body.custom-theme .achievement,
+body.custom-theme .reward {
+    background: #261b35;
+    border-color: #3d2b55;
+}
+
+body.custom-theme .progress-fill {
+    background: #9b6cff;
+}
+
+body.custom-theme .reward-cost,
+body.custom-theme .quest strong {
+    color: #c09cff;
+}
+
+body.custom-theme button {
+    background: #9b6cff;
+    color: white;
+}
+/* SPECIAL BADGE */
+
+.special-badge {
+    border: 1px solid #f5b942;
+}
+
+.special-badge:not(.locked) {
+    opacity: 1;
+    background: #29231a;
+}
+
+.special-badge:not(.locked) strong {
+    color: #f5b942;
+}
+/* =====================================
+   PROFILE SECTION
+   ===================================== */
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.profile-display {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.profile-avatar {
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    overflow: hidden;
+    flex-shrink: 0;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: #f1f5f9;
+}
+
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    display: block;
+}
+
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+}
+
+.profile-info strong {
+    font-size: 15px;
+}
+
+.profile-info button {
+    border: none;
+    background: transparent;
+    cursor: pointer;
+    font-size: 12px;
+    padding: 2px 0;
+}
+/* =====================================
+   PREMIUM PROFILE BLOCK
+===================================== */
+
+.topbar-right {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Profile Container */
+.profile-display {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    padding: 8px 14px 8px 8px;
+
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid rgba(255, 255, 255, 0.15);
+
+    border-radius: 16px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.15);
+
+    transition: all 0.25s ease;
+}
+
+/* Hover Effect */
+.profile-display:hover {
+    transform: translateY(-2px);
+
+    border-color: rgba(255, 215, 0, 0.45);
+
+    box-shadow:
+        0 6px 20px rgba(0, 0, 0, 0.2);
+}
+
+/* Avatar */
+.profile-avatar {
+    width: 42px;
+    height: 42px;
+
+    border-radius: 50%;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    overflow: hidden;
+
+    background: linear-gradient(
+        135deg,
+        #ffd700,
+        #ffb700
+    );
+
+    border: 2px solid rgba(255, 215, 0, 0.8);
+
+    box-shadow:
+        0 0 12px rgba(255, 215, 0, 0.35);
+
+    font-size: 22px;
+}
+
+/* Profile Image */
+.profile-avatar img {
+    width: 100%;
+    height: 100%;
+
+    object-fit: cover;
+    object-position: center;
+
+    display: block;
+}
+
+/* Name + Edit */
+.profile-info {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 2px;
+}
+
+/* Username */
+.profile-info strong {
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    max-width: 120px;
+
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* Edit Button */
+#edit-profile-btn {
+    padding: 0;
+
+    background: transparent;
+    border: none;
+
+    color: rgba(255, 255, 255, 0.65);
+
+    font-size: 12px;
+
+    cursor: pointer;
+
+    transition: all 0.2s ease;
+}
+
+#edit-profile-btn:hover {
+    color: #ffd700;
+    transform: translateX(2px);
+}
+
+/* Coins block */
+.coin-display {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+
+    padding: 10px 16px;
+
+    border-radius: 14px;
+
+    background: rgba(255, 215, 0, 0.12);
+
+    border: 1px solid rgba(255, 215, 0, 0.25);
+
+    box-shadow:
+        0 4px 15px rgba(0, 0, 0, 0.15);
+}
